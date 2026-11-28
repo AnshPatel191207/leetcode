@@ -1,0 +1,12 @@
+// Last updated: 28/11/2026, 15:19:37
+class Solution {
+public:
+    int sumBase(int n, int k) {
+        int sum = 0;
+        while (n>0) {
+            sum = sum + n%k;
+            n=n/k;
+        }
+        return sum;
+    }
+};
